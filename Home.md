@@ -1,13 +1,13 @@
 screenshots
 
-Tabline
-[[/screenshots/tab.gif|tabline]]
+Tabline, Statusline, Lint Message, Command line and Message
+[[/screenshots/main.png|tabline]]
 
 Fuzzy Finder
-[[/screenshots/fuzzyfinder.gif|fuzzyfinder]]
+[[/screenshots/fuzzy.png|fuzzyfinder]]
 
-Function signature
-[[/screenshots/signature.gif|sigature]]
+Autocomplete Menu
+[[/screenshots/popup.png|popup]]
 
-Lint error popup
-[[/screenshots/lint.gif|lint]]
+Function Signature
+[[/screenshots/signature.png|sigature]]
