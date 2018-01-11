@@ -1,3 +1,7 @@
+* [Modern UI](#tabline-statusline-lint-message-command-line-and-message)
+* [Fuzzy finder](#fuzzy-finder-in-gui)
+* [Autocomplete](#autocomplete-menu-and-function-signature)
+
 ### Tabline, Statusline, Lint Message, Command line and Message
 
 ![](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/main.png)

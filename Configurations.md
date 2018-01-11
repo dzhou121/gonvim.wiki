@@ -1,33 +1,39 @@
-- [Modern UI](#modern-ui)
-- [Fuzzy finder](#fuzzy-finder-in-gui)
+* [Modern UI](#modern-ui)
+  * [Statusline](#disable-statusline)
+  * [Tabline](#disable-tabline)
+  * [Lint](#disable-the-lint-message-popup)
+  * [Split](#disable-drawing-of-split-by-gonvim)
+  * [Full screen](#start-in-fullscreen-mode)
+* [Fuzzy finder](#fuzzy-finder-in-gui)
+* [Font](#font-and-line-spacing)
 
 ### Modern UI
 
-Disable Statusline
+##### Disable Statusline
 
 ```vim
 let g:gonvim_draw_statusline = 0
 ```
 
-Disable Tabline
+##### Disable Tabline
 
 ```vim
 let g:gonvim_draw_tabline = 0
 ```
 
-Disable the lint message popup using
+##### Disable the lint message popup
 
 ```vim
 let g:gonvim_draw_lint = 0
 ```
 
-#### Disable drawing of split by gonvim
+##### Disable drawing of split by gonvim
 
 ```vim
 let g:gonvim_draw_split = 0
 ```
 
-Start in fullscreen mode
+##### Start in fullscreen mode
 
 ```vim
 let g:gonvim_start_fullscreen = 1
@@ -57,8 +63,6 @@ GonvimFuzzyBuffers - For searching opened Buffers
 ```
 
 ## Miscellaneous Configuration
-
-
 
 #### Font and Line spacing
 
