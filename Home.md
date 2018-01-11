@@ -1,14 +1,8 @@
-screenshots
+###Documentation
 
-Tabline, Statusline, Lint Message, Command line and Message
-[[/screenshots/main.png|tabline]]
+* [Features](Features)
+* [Configurations](Configurations)
 
-Fuzzy Finder
-[[/screenshots/fuzzy.png|fuzzyfinder]]
+### Contributing
 
-Autocomplete Menu
-[[/screenshots/popup.png|popup]]
-
-Function Signature
-[[/screenshots/signature.png|sigature]]
-
+* [Development](Development) - How to build & debug Gonvim
