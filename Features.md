@@ -10,6 +10,10 @@
 
 ![](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/fuzzy.png)
 
+### Workspace
+
+![](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/workspace.png)
+
 ## Autocomplete Menu and Function signature
 
 ![Readme](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/popup.png)
