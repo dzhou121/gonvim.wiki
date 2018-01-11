@@ -26,8 +26,6 @@ let g:gonvim_start_fullscreen = 1
 
 ### Fuzzy finder in GUI
 
-![](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/fuzzy.png)
-
 To set up fuzzy finder :
 
 * Install [dzhou121/gonvim-fuzzy](https://github.com/dzhou121/gonvim-fuzzy).
@@ -48,11 +46,6 @@ GonvimFuzzyBLines  - For Lines in the Current File
 GonvimFuzzyAg      - For runing FZF_AG ( searches current directory )
 GonvimFuzzyBuffers - For searching opened Buffers
 ```
-
-## Autocomplete Menu and Function signature
-
-![Readme](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/popup.png)
-![Readme](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/signature.png)
 
 ## Miscellaneous Configuration
 
