@@ -1,3 +1,4 @@
+* [Version](#version)
 * [Modern UI](#modern-ui)
   * [Statusline](#disable-statusline)
   * [Tabline](#disable-tabline)
@@ -8,6 +9,12 @@
 * [Workspace](#workspace)
 * [Markdown Preview](#markdown-preview)
 * [Font](#font-and-line-spacing)
+
+### Version
+
+```
+GonvimVersion           - Show Gonvim version
+```
 
 ### Modern UI
 
