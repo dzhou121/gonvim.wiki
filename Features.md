@@ -1,6 +1,7 @@
 * [Modern UI](#tabline-statusline-lint-message-command-line-and-message)
 * [Fuzzy finder](#fuzzy-finder-in-gui)
 * [Workspace](#workspace)
+* [Markdown Preview](#markdown-preview)
 * [Autocomplete](#autocomplete-menu-and-function-signature)
 
 ### Tabline, Statusline, Lint Message, Command line and Message
@@ -14,6 +15,10 @@
 ### Workspace
 
 ![](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/workspace.png)
+
+### Markdown Preview
+
+![](https://raw.githubusercontent.com/wiki/dzhou121/gonvim/screenshots/markdown.png)
 
 ### Autocomplete Menu and Function signature
 
