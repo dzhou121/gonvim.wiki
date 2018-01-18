@@ -6,6 +6,7 @@
   * [Full screen](#start-in-fullscreen-mode)
 * [Fuzzy finder](#fuzzy-finder-in-gui)
 * [Workspace](#workspace)
+* [Markdown Preview](#markdown-preview)
 * [Font](#font-and-line-spacing)
 
 ### Modern UI
@@ -72,6 +73,12 @@ GonvimWorkspaceNew       -  Create a new workspace
 GonvimWorkspaceNext      -  Switch to the next workspace
 GonvimWorkspacePrevious  -  Switch to the previous workspace
 GonvimWorkspaceSwitch n  -  Switch to workspace n
+```
+
+### Markdown Preview
+
+```
+GonvimMarkdown           - Toggle markdown preview window
 ```
 
 ## Miscellaneous Configuration
